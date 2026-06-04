@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interest Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div class="app">
+        <div class="header" id="title">Simple Interest</div>
+
+        <div class="toggle">
+            <button class="active" id="simpleBtn">Simple</button>
+            <button id="compoundBtn">Compound</button>
+        </div>
+
+        <div class="card">
+            <input type="number" id="principal" placeholder="Principal Amount (₹)" />
+
+            <select id="interestType">
+                <option value="annual">Annual Interest</option>
+                <option value="monthly">Monthly Interest</option>
+            </select>
+
+            <select id="compoundType" class="hide">
+                <option value="1">Compounded Annually</option>
+                <option value="2">Compounded Half-Yearly</option>
+                <option value="4">Compounded Quarterly</option>
+                <option value="12">Compounded Monthly</option>
+            </select>
+
+            <input type="number" id="rate" placeholder="Rate of Interest (%)" />
+            <input type="number" id="years" placeholder="Years" />
+            <input type="number" id="months" placeholder="Months" />
+
+            <button class="calculate" onclick="calculate()">Calculate</button>
+        </div>
+
+        <div class="result">
+            <p><strong>Principal:</strong> ₹<span id="pOut">0</span></p>
+            <p><strong>Interest:</strong> ₹<span id="iOut">0</span></p>
+            <p><strong>Total Amount:</strong> ₹<span id="tOut">0</span></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
